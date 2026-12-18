@@ -1,8 +1,8 @@
-# ============================================================
+# -----------------------------------------------------------
 # server.py
 # Aplikasi Web Server Sederhana berbasis Python Flask
 # Praktikum Pertemuan 1 - Inisiasi Proyek Web Server & GitHub
-# ============================================================
+# -----------------------------------------------------------
 
 import os
 import socket
@@ -13,7 +13,7 @@ from flask import Flask, jsonify
 app = Flask(__name__)
 
 # Membaca konfigurasi dari Environment Variable
-APP_AUTHOR = os.getenv("APP_AUTHOR", "Prabodoh")
+APP_AUTHOR = os.getenv("APP_AUTHOR", "Dave")
 APP_ENV = os.getenv("APP_ENV", "Development")
 
 APP_PORT = 5000
